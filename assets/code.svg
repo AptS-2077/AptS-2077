@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 17" width="760" height="68" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="line">
+      <stop stop-color="#9981d8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ec94ac"/>
+      <stop offset="1" stop-color="#9981d8" stop-opacity="0"/>
+    </linearGradient>
+    <path id="star" d="M0 2h2V0h1v2h2v1H3v2H2V3H0Z"/>
+    <path id="bracket" d="M84 4h2v2h-2v2h-2v1h2v2h2v2h-2v-2h-2V9h-2V8h2V6h2Z"/>
+  </defs>
+  <path fill="url(#line)" d="M0 8h76v1H0ZM114 8h76v1h-76Z"/>
+  <g fill="#e89c82"><use href="#star" x="65" y="6"/><use href="#star" x="120" y="6"/></g>
+  <g fill="#9384d5"><use href="#bracket"/><use href="#bracket" transform="translate(190 0) scale(-1 1)"/>
+    <path d="M46 7h2v2h-2zM142 7h2v2h-2z"/>
+  </g>
+  <path fill="#d75c8e" d="M89 5h2V3h3v2h2V3h3v2h2v4h-2v2h-2v2h-1v1h-2v-1h-1v-2h-2V9h-2Z"/>
+  <path fill="#f899a6" d="M89 5h2V3h3v2h2V3h3v2h1v3h-2v2h-2v1h-3V9h-2V8h-2Z"/>
+  <path fill="#ffe3ba" d="M91 5h2v2h-2Z"/>
+</svg>
