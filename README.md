@@ -5,19 +5,19 @@
 <h3 align="center">嘿，初次见面！👋</h3>
 
 <p align="center">
-  这里是 <strong>AptS-2077</strong>，一名来自中国扬州的学生&nbsp;🇨🇳<br>
-  🐍&nbsp;Python&nbsp;·&nbsp;🐧&nbsp;Linux&emsp; 🎵&nbsp;合唱&nbsp;·&nbsp;📖&nbsp;诗与散文
+  这里是 <strong>AptS-2077</strong>，一名来&#8288;自&#8288;中&#8288;国&#8288;扬&#8288;州&#8288;的&#8288;学&#8288;生&nbsp;🇨🇳<br>
+  🐍&nbsp;Python&nbsp;·&nbsp;🐧&nbsp;Linux&emsp; 🎵&nbsp;合&#8288;唱&nbsp;·&nbsp;📖&nbsp;诗&#8288;与&#8288;散&#8288;文
 </p>
 
 <p align="center">
-  喜欢用中文和英文写诗，有时也写些散文。<br>
+  喜欢用中文和英文写诗，有&#8288;时&#8288;也&#8288;写&#8288;些&#8288;散&#8288;文。<br>
   最爱刘慈欣的<strong>《三体》三部曲</strong>。<br>
   很久以前曾是合唱团的一员，<br>
   最喜欢听<a href="https://www.rainbowsingers.cn/">上海彩虹室内合唱团</a>的歌。
 </p>
 
 <p align="center">
-  <em><del>或许我是一个更擅长文科的计算机学科学生？</del></em>
+  <em><del>或许我是一个更擅长文科的计&#8288;算&#8288;机&#8288;学&#8288;科&#8288;学&#8288;生？</del></em>
 </p>
 
 <p align="center">
